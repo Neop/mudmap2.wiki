@@ -1,4 +1,5 @@
 Welcome to the MUD Map wiki!
+MUD Map is a simple tool to create and organize maps for text-based games like text-adventures, MUDs and MUSHs.
 
 # MUD Map 2
 [User manual / quick start guide](https://github.com/Neop/mudmap2/wiki/MUD-Map-2-user-manual)
